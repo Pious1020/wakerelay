@@ -1,0 +1,19 @@
+.DS_Store
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Secrets and signing material
+.env*
+*.pem
+*.p12
+*.p8
+*.key
+*.cer
+*.mobileprovision
+GoogleService-Info.plist

@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		003E728FDE0E23433148394D /* AlarmIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A00AE3989B7BB924C8F365 /* AlarmIntents.swift */; };
+		06BE3EDAA3E29D2528A28BE2 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C0C4B467B530D875AB0767 /* AppModel.swift */; };
+		100DC5185ABF4ED82A3434CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1361197F16A556291F6FF49E /* Assets.xcassets */; };
+		1085CE1D5564D53642AB575E /* RelayCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F568BB871A8C447027732A21 /* RelayCoreTests.swift */; };
+		175CAC52441E9660CE1F862A /* InviteGuardianView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69ABF76F6A7F0F12E07956D6 /* InviteGuardianView.swift */; };
+		2AC9190D57D5C29B1D7249D7 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075F2F29AD726B27550D4B82 /* ProfileView.swift */; };
+		3B02A78E018FB6EC2A2627AB /* LocalSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B930EA88FEB91D2150C86847 /* LocalSnapshotStore.swift */; };
+		3B068ACBABFAF5764270D71F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A51D16738B2C8DA19412C49 /* Models.swift */; };
+		567AD6036C45F402A5F01CB2 /* AlarmsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBA31D1CCF6C0A242FB3442D /* AlarmsView.swift */; };
+		5851480F149AF26BB57B7890 /* CircleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2497238B317FD62CB274D6F1 /* CircleView.swift */; };
+		6D6019ECA5808CA733279320 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A3CD3F544F2368897E2ADB /* OnboardingView.swift */; };
+		7166806E6F818DBC946DE5C5 /* RelayTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7159E6669D6922FB64B593DA /* RelayTheme.swift */; };
+		76C3D5312F8FC1650570C2F9 /* WakeRelayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A9F19CD0F4B30F1774D42D6 /* WakeRelayApp.swift */; };
+		BED6FC96B249CC7214B4C599 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA06A78CFA86471906597D07 /* AppDelegate.swift */; };
+		C7EA2904B3DD527A80F032CE /* AlarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72B8FCB8DCCC39545A6B38DF /* AlarmScheduler.swift */; };
+		C9EDC8E8CFC72D12A8A6B0E5 /* CloudKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4DEDDDAD8F6820F7AF65B1 /* CloudKitService.swift */; };
+		DDF99FA215D09F160A84BD84 /* RelayUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = A482E4A7AAA16EC3737035A7 /* RelayUtilities.swift */; };
+		EC10F9A99908870FBD716D6A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A6392E3C2CEA217088DB69 /* RootView.swift */; };
+		F14775BDC41FC33A3BD86885 /* CreateAlarmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 507CF995FA331C133C0B92BB /* CreateAlarmView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		87F80162C7F46C098D50301C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2F013589A6503F1BB436B497 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0EF22711A65BDBECF890C3EC;
+			remoteInfo = WakeRelay;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		075F2F29AD726B27550D4B82 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		1361197F16A556291F6FF49E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20A3CD3F544F2368897E2ADB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		2497238B317FD62CB274D6F1 /* CircleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleView.swift; sourceTree = "<group>"; };
+		2A9F19CD0F4B30F1774D42D6 /* WakeRelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeRelayApp.swift; sourceTree = "<group>"; };
+		354EA728F5C510548312B513 /* WakeRelayTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WakeRelayTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A51D16738B2C8DA19412C49 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		507CF995FA331C133C0B92BB /* CreateAlarmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAlarmView.swift; sourceTree = "<group>"; };
+		5D4DEDDDAD8F6820F7AF65B1 /* CloudKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitService.swift; sourceTree = "<group>"; };
+		69ABF76F6A7F0F12E07956D6 /* InviteGuardianView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InviteGuardianView.swift; sourceTree = "<group>"; };
+		7159E6669D6922FB64B593DA /* RelayTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayTheme.swift; sourceTree = "<group>"; };
+		71C381AC171D31405CDB3F5B /* WakeRelay.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WakeRelay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		72B8FCB8DCCC39545A6B38DF /* AlarmScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmScheduler.swift; sourceTree = "<group>"; };
+		A482E4A7AAA16EC3737035A7 /* RelayUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayUtilities.swift; sourceTree = "<group>"; };
+		A4C0C4B467B530D875AB0767 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A8A6392E3C2CEA217088DB69 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B930EA88FEB91D2150C86847 /* LocalSnapshotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSnapshotStore.swift; sourceTree = "<group>"; };
+		BA06A78CFA86471906597D07 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D8A00AE3989B7BB924C8F365 /* AlarmIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmIntents.swift; sourceTree = "<group>"; };
+		EBA31D1CCF6C0A242FB3442D /* AlarmsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmsView.swift; sourceTree = "<group>"; };
+		F568BB871A8C447027732A21 /* RelayCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayCoreTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		029F2FB957960B40609CA4BF /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				7159E6669D6922FB64B593DA /* RelayTheme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		324ED5F5D458948E99A5C122 /* Alarms */ = {
+			isa = PBXGroup;
+			children = (
+				EBA31D1CCF6C0A242FB3442D /* AlarmsView.swift */,
+				507CF995FA331C133C0B92BB /* CreateAlarmView.swift */,
+			);
+			path = Alarms;
+			sourceTree = "<group>";
+		};
+		381299C8CEF38AD575BE836C /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				075F2F29AD726B27550D4B82 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		42B7187C73A871896C85ADD6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71C381AC171D31405CDB3F5B /* WakeRelay.app */,
+				354EA728F5C510548312B513 /* WakeRelayTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6132592E0539ED4196694B2B /* WakeRelayTests */ = {
+			isa = PBXGroup;
+			children = (
+				F568BB871A8C447027732A21 /* RelayCoreTests.swift */,
+			);
+			path = WakeRelayTests;
+			sourceTree = "<group>";
+		};
+		782D562CD69EDB740257E774 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1361197F16A556291F6FF49E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7B4772F8B42C2545DCA8305F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3A51D16738B2C8DA19412C49 /* Models.swift */,
+				A482E4A7AAA16EC3737035A7 /* RelayUtilities.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		871DA38E848BB76D3DE68C49 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D8A00AE3989B7BB924C8F365 /* AlarmIntents.swift */,
+				BA06A78CFA86471906597D07 /* AppDelegate.swift */,
+				A4C0C4B467B530D875AB0767 /* AppModel.swift */,
+				20A3CD3F544F2368897E2ADB /* OnboardingView.swift */,
+				A8A6392E3C2CEA217088DB69 /* RootView.swift */,
+				2A9F19CD0F4B30F1774D42D6 /* WakeRelayApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A6B83F9F928D237D0C515A5E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				324ED5F5D458948E99A5C122 /* Alarms */,
+				D31DCA1FF12B6F97E2DA7F37 /* Circle */,
+				381299C8CEF38AD575BE836C /* Profile */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CCAE4AD54E7AE08D459B88D6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				72B8FCB8DCCC39545A6B38DF /* AlarmScheduler.swift */,
+				5D4DEDDDAD8F6820F7AF65B1 /* CloudKitService.swift */,
+				B930EA88FEB91D2150C86847 /* LocalSnapshotStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CEF41501308D137C0A2AD0B3 = {
+			isa = PBXGroup;
+			children = (
+				ED98CFEA723776B6D46A872D /* WakeRelay */,
+				6132592E0539ED4196694B2B /* WakeRelayTests */,
+				42B7187C73A871896C85ADD6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D31DCA1FF12B6F97E2DA7F37 /* Circle */ = {
+			isa = PBXGroup;
+			children = (
+				2497238B317FD62CB274D6F1 /* CircleView.swift */,
+				69ABF76F6A7F0F12E07956D6 /* InviteGuardianView.swift */,
+			);
+			path = Circle;
+			sourceTree = "<group>";
+		};
+		ED98CFEA723776B6D46A872D /* WakeRelay */ = {
+			isa = PBXGroup;
+			children = (
+				871DA38E848BB76D3DE68C49 /* App */,
+				7B4772F8B42C2545DCA8305F /* Core */,
+				A6B83F9F928D237D0C515A5E /* Features */,
+				782D562CD69EDB740257E774 /* Resources */,
+				CCAE4AD54E7AE08D459B88D6 /* Services */,
+				029F2FB957960B40609CA4BF /* Shared */,
+			);
+			path = WakeRelay;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0EF22711A65BDBECF890C3EC /* WakeRelay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9966F583240F4DA8C7EFBBF /* Build configuration list for PBXNativeTarget "WakeRelay" */;
+			buildPhases = (
+				18D74B72F3533A666F268F22 /* Sources */,
+				E3B1B96640762D0BDAE00974 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WakeRelay;
+			packageProductDependencies = (
+			);
+			productName = WakeRelay;
+			productReference = 71C381AC171D31405CDB3F5B /* WakeRelay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6BAA30CDE7BDA509C02D9A1D /* WakeRelayTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 87F3B7F345E551B7787A0ADA /* Build configuration list for PBXNativeTarget "WakeRelayTests" */;
+			buildPhases = (
+				7EA67F3B732E5CF22B399A7C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4852F7C55A5D37ADBB348DE /* PBXTargetDependency */,
+			);
+			name = WakeRelayTests;
+			packageProductDependencies = (
+			);
+			productName = WakeRelayTests;
+			productReference = 354EA728F5C510548312B513 /* WakeRelayTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2F013589A6503F1BB436B497 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					0EF22711A65BDBECF890C3EC = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					6BAA30CDE7BDA509C02D9A1D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D61122FB36B352B07D101739 /* Build configuration list for PBXProject "WakeRelay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CEF41501308D137C0A2AD0B3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 42B7187C73A871896C85ADD6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0EF22711A65BDBECF890C3EC /* WakeRelay */,
+				6BAA30CDE7BDA509C02D9A1D /* WakeRelayTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E3B1B96640762D0BDAE00974 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100DC5185ABF4ED82A3434CF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18D74B72F3533A666F268F22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				003E728FDE0E23433148394D /* AlarmIntents.swift in Sources */,
+				C7EA2904B3DD527A80F032CE /* AlarmScheduler.swift in Sources */,
+				567AD6036C45F402A5F01CB2 /* AlarmsView.swift in Sources */,
+				BED6FC96B249CC7214B4C599 /* AppDelegate.swift in Sources */,
+				06BE3EDAA3E29D2528A28BE2 /* AppModel.swift in Sources */,
+				5851480F149AF26BB57B7890 /* CircleView.swift in Sources */,
+				C9EDC8E8CFC72D12A8A6B0E5 /* CloudKitService.swift in Sources */,
+				F14775BDC41FC33A3BD86885 /* CreateAlarmView.swift in Sources */,
+				175CAC52441E9660CE1F862A /* InviteGuardianView.swift in Sources */,
+				3B02A78E018FB6EC2A2627AB /* LocalSnapshotStore.swift in Sources */,
+				3B068ACBABFAF5764270D71F /* Models.swift in Sources */,
+				6D6019ECA5808CA733279320 /* OnboardingView.swift in Sources */,
+				2AC9190D57D5C29B1D7249D7 /* ProfileView.swift in Sources */,
+				7166806E6F818DBC946DE5C5 /* RelayTheme.swift in Sources */,
+				DDF99FA215D09F160A84BD84 /* RelayUtilities.swift in Sources */,
+				EC10F9A99908870FBD716D6A /* RootView.swift in Sources */,
+				76C3D5312F8FC1650570C2F9 /* WakeRelayApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7EA67F3B732E5CF22B399A7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1085CE1D5564D53642AB575E /* RelayCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E4852F7C55A5D37ADBB348DE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0EF22711A65BDBECF890C3EC /* WakeRelay */;
+			targetProxy = 87F80162C7F46C098D50301C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A28B5B54A4633D710A362BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WakeRelay/WakeRelay.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = WakeRelay/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piousvir.WakeRelay;
+				PRODUCT_NAME = WakeRelay;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0D73ADB1106A1D5A89DEB7BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3DBD05A6292F0D08170A5E44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		70476C556DBAADF1D5D5D8B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WakeRelay/WakeRelay.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = WakeRelay/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piousvir.WakeRelay;
+				PRODUCT_NAME = WakeRelay;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9BC26FFC540B875816C6849B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piousvir.WakeRelayTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WakeRelay.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WakeRelay";
+			};
+			name = Release;
+		};
+		EB12A8E40D8DB9E28BF5BF32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piousvir.WakeRelayTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WakeRelay.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WakeRelay";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		87F3B7F345E551B7787A0ADA /* Build configuration list for PBXNativeTarget "WakeRelayTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB12A8E40D8DB9E28BF5BF32 /* Debug */,
+				9BC26FFC540B875816C6849B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D61122FB36B352B07D101739 /* Build configuration list for PBXProject "WakeRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DBD05A6292F0D08170A5E44 /* Debug */,
+				0D73ADB1106A1D5A89DEB7BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9966F583240F4DA8C7EFBBF /* Build configuration list for PBXNativeTarget "WakeRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70476C556DBAADF1D5D5D8B1 /* Debug */,
+				0A28B5B54A4633D710A362BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2F013589A6503F1BB436B497 /* Project object */;
+}

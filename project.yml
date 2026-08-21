@@ -1,0 +1,82 @@
+name: WakeRelay
+options:
+  bundleIdPrefix: com.piousvir
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    STRING_CATALOG_GENERATE_SYMBOLS: YES
+targets:
+  WakeRelay:
+    type: application
+    platform: iOS
+    sources:
+      - path: WakeRelay
+        excludes:
+          - Resources/Info.plist
+          - WakeRelay.entitlements
+    resources:
+      - path: WakeRelay/Resources
+        excludes:
+          - Info.plist
+    info:
+      path: WakeRelay/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Rouse
+        CFBundleName: Rouse
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        CKSharingSupported: true
+        LSRequiresIPhoneOS: true
+        NSAlarmKitUsageDescription: Rouse schedules alarms for you and the friends who agreed to keep you accountable.
+        UIApplicationSupportsIndirectInputEvents: true
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - remote-notification
+    entitlements:
+      path: WakeRelay/WakeRelay.entitlements
+      properties:
+        aps-environment: development
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.com.piousvir.WakeRelay
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.ubiquity-kvstore-identifier: "$(TeamIdentifierPrefix)com.piousvir.WakeRelay"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.piousvir.WakeRelay
+        PRODUCT_NAME: WakeRelay
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_ENTITLEMENTS: WakeRelay/WakeRelay.entitlements
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+    scheme:
+      testTargets:
+        - WakeRelayTests
+  WakeRelayTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: WakeRelayTests
+    dependencies:
+      - target: WakeRelay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.piousvir.WakeRelayTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/WakeRelay.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WakeRelay"
+        BUNDLE_LOADER: "$(TEST_HOST)"
